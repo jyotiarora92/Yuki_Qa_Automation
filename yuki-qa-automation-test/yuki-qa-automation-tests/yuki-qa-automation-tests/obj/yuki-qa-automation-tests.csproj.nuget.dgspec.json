@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\jatin\\Downloads\\qa-automation-test\\yuki-qa-automation-test\\yuki-qa-automation-tests\\yuki-qa-automation-tests\\yuki-qa-automation-tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\jatin\\Downloads\\qa-automation-test\\yuki-qa-automation-test\\yuki-qa-automation-tests\\yuki-qa-automation-tests\\yuki-qa-automation-tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\jatin\\Downloads\\qa-automation-test\\yuki-qa-automation-test\\yuki-qa-automation-tests\\yuki-qa-automation-tests\\yuki-qa-automation-tests.csproj",
+        "projectName": "yuki-qa-automation-tests",
+        "projectPath": "C:\\Users\\jatin\\Downloads\\qa-automation-test\\yuki-qa-automation-test\\yuki-qa-automation-tests\\yuki-qa-automation-tests\\yuki-qa-automation-tests.csproj",
+        "packagesPath": "C:\\Users\\jatin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\jatin\\Downloads\\qa-automation-test\\yuki-qa-automation-test\\yuki-qa-automation-tests\\yuki-qa-automation-tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\jatin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.10.0, )"
+            },
+            "Microsoft.Playwright": {
+              "target": "Package",
+              "version": "[1.44.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[3.14.0, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[4.3.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Yuki QA Automation Tests
+This repository contains a Playwright-based UI automation framework implemented in C# for end-to-end testing of the Yuki web application.
+
+Project Structure
+Configuration:All environment-specific variables and locators are stored in appsettings.json. 
+Setup: This contains PlaywrightSetup class, which manages test setup and teardown (browser launch, context initialization, and cleanup).
+
+Page Object Model (POM):
+The framework follows the Page Object Model design pattern to improve maintainability and reuse.
+-> HomePage.cs encapsulates methods to navigate URLs.
+-> InvoicePage.cs handles invoice-related page actions.
+
+Tests:
+UnitTest.cs contains NUnit test cases that use POM classes to perform browser interactions and assertions.
+
+Usage
+To run all tests, use:
+
+-> dotnet test
+To generate detailed test reports (.trx format), run:
+
+-> dotnet test --logger trx
+Test results will be saved under the Test Results directory.
+
